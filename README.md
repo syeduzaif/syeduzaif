@@ -31,11 +31,6 @@ Production Flutter work at SimpliEd: offline-first systems, application reliabil
 - **[Flutter Frontend Design](https://github.com/syeduzaif/flutter-frontend-design)** — an AI coding skill / design toolkit focused on Flutter frontend quality, structure, and UI implementation.
 - **[Developer Portfolio]([PORTFOLIO_URL])** — selected Flutter work and contact.
 
-### Open-source contributions
-Eight merged pull requests across open-source Flutter projects during Hacktoberfest, covering documentation improvements and bug fixes.
-- [PR_LINK_1]
-- [PR_LINK_2]
-
 ### Currently learning
 Deepening offline-first synchronisation strategies, testing practices, and CI/CD — alongside product thinking to complement my engineering work.
 
@@ -47,5 +42,5 @@ Deepening offline-first synchronisation strategies, testing practices, and CI/CD
 ### Contact
 - **LinkedIn:** https://www.linkedin.com/in/syed-uzaif/
 - **GitHub:** https://github.com/syeduzaif
-- **Portfolio:** [PORTFOLIO_URL]
-- **Email:** syeduzaifamin980@gmail.com
+- **Portfolio:**https://syed-uzaif-portfolio.vercel.app/
+- **Email:** syeduzaifamin@gmail.com
