@@ -1,46 +1,40 @@
 # Syed Uzaif
 
-**Flutter Developer — offline-first & production mobile apps · Karachi, Pakistan**
+**Mobile Product Engineer · Software Engineer at SimpliEd · Karachi, Pakistan**
 
-I build, improve, and release real production mobile applications, with a focus on offline-first architecture, reliability, and measurable performance.
+I build, improve and release production mobile apps in Flutter, and since October 2026 I also build the server APIs and automated release builds behind them.
 
-### Professional positioning
-Flutter Developer with nearly two years of production experience. I've owned mobile development end to end — architecture, implementation, API integration, QA coordination, and Android/iOS releases — and was promoted from intern to full-time Flutter Developer within three months.
+### Where I am now
+- **Software Engineer at SimpliEd** (since October 2026). Promoted from Flutter Developer, who was promoted from intern within three months.
+- Education apps used by students, parents and teachers: two live production apps with 10,000+ cumulative downloads across Google Play and the App Store, plus an offline-first Teacher app.
+- Work spans the full path of a feature: server APIs (Node.js, NestJS, MongoDB, PostgreSQL), Flutter screens, automatic app builds, and store releases.
 
-### Current focus
-Production Flutter work at SimpliEd: offline-first systems, application reliability, and CI/CD. Outside work I build side products and author Flutter tooling.
-
-### Measurable production experience
-- Shipped production apps with **10,000+ cumulative downloads** across Google Play and the App Store.
-- Improved initial load time from ~3.2s to ~1.76s.
-- Reduced application bundle size by ~28%.
-- Helped sustain ~99%+ crash-free sessions.
-- Released through Google Play, the App Store, Play Internal Testing, and TestFlight.
+### Measurable results
+- Initial load time cut from ~3.2s to ~1.76s (about 45% faster).
+- App bundle size reduced by ~28%.
+- ~99%+ crash-free sessions.
+- Released through Google Play, the App Store, Play Internal Testing and TestFlight.
 
 ### Technology stack
-- **Core:** Flutter, Dart
-- **State & architecture:** Riverpod, Stacked (MVVM), Provider, Clean Architecture, Repository Pattern
-- **Offline & data:** Drift, SQLite, offline-first architecture, outbox-based synchronisation
-- **Backend & cloud:** Firebase (Auth, Firestore, Cloud Messaging, Crashlytics, Analytics, Remote Config), REST APIs, Dio
-- **Delivery:** Git, GitHub Actions, CI/CD, Play Store, App Store, TestFlight
+- **Mobile:** Flutter, Dart
+- **Architecture & state:** Riverpod, Stacked (MVVM), Provider, Clean Architecture, Repository Pattern
+- **Offline & data:** Drift, SQLite, offline-first design, outbox-based sync
+- **Backend:** Node.js, Express.js, NestJS, TypeScript, MongoDB, PostgreSQL, Redis, REST APIs
+- **Cloud & delivery:** Firebase (Auth, Firestore, Messaging, Crashlytics, Remote Config), Git, GitHub Actions, CI/CD
 
-### Selected projects
-- **[Budget Buddy](https://buddgetbuddy.vercel.app)** — a personal finance and expense-tracking product for mobile and web. Built with Flutter, Firebase Authentication and Firestore, Google Sign-In, AI-assisted budgeting, and a GitHub Actions CI/CD release pipeline. *(Product / case study — source may be private.)*
-- **[Flutter Offline-First Reference](https://github.com/syeduzaif/flutter-offline-first-reference)** — a reference implementation of offline-first patterns: the local database as the source of truth, offline writes, an outbox queue, and synchronisation after reconnection. Built with Riverpod, Drift/SQLite, and a repository-based architecture.
-- **[Flutter Theme Factory](https://github.com/syeduzaif/flutter-theme-factory)** — an AI coding skill / prompt-based toolkit for generating Flutter themes and design systems.
-- **[Flutter Frontend Design](https://github.com/syeduzaif/flutter-frontend-design)** — an AI coding skill / design toolkit focused on Flutter frontend quality, structure, and UI implementation.
-- **[Developer Portfolio]([PORTFOLIO_URL])** — selected Flutter work and contact.
-
-### Currently learning
-Deepening offline-first synchronisation strategies, testing practices, and CI/CD — alongside product thinking to complement my engineering work.
+### Side projects
+- **[Voice Notes Local](https://github.com/syeduzaif/voice-notes)**: a privacy-first Android voice-notes app. Speech (Whisper) and summaries (Qwen through llama.cpp) run on the phone, with no account or server. In closed testing on Google Play. [Case study](https://syeduzaif.github.io/work/voice-notes/).
+- **Budget Buddy**: an independent budgeting product with offline-first capture, in active development (private repo).
+- **[Flutter Theme Factory](https://github.com/syeduzaif/flutter-theme-factory)** and **[Flutter Frontend Design](https://github.com/syeduzaif/flutter-frontend-design)**: AI coding skills for Flutter themes and UI.
 
 ### Open to work
 - Remote roles
 - Relocation to Islamabad or Rawalpindi
 - Suitable roles in Karachi
 
-### Contact
+### Links
+- **Portfolio:** https://syeduzaif.github.io
+- **Résumé:** https://syeduzaif.github.io/documents/Syed_Uzaif_Resume.pdf
 - **LinkedIn:** https://www.linkedin.com/in/syed-uzaif/
-- **GitHub:** https://github.com/syeduzaif
-- **Portfolio:**https://syed-uzaif-portfolio.vercel.app/
+- **YouTube:** https://www.youtube.com/@uzaif_is_here
 - **Email:** syeduzaifamin@gmail.com
